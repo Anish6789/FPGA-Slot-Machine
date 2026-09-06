@@ -1,8 +1,10 @@
-FPGA Slot Machine:
+FPGA Slot Machine
+
 A digital slot machine implemented in Verilog and deployed on an FPGA.
 The project uses three seven-segment displays to cycle through values and checks for matching values to determine a pair/jackpot.
 
-Overview:
+Overview
+
 The system continuously cycles values on three seven-segment displays.
 When the game is played, the displayed values are checked to determine how many match.
 
